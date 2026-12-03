@@ -17,7 +17,7 @@ fi
 
 if [ ! -d "freetype" ]
 then
-  git clone https://github.com/freetype/freetype.git --depth=1 -b VER-2-14-3
+  git clone https://github.com/freetype/freetype.git --depth=1 -b VER-2-15-0
 fi
 
 API_LEVEL=21
